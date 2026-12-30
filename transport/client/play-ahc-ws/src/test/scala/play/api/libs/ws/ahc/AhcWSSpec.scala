@@ -631,9 +631,9 @@ class AhcWSSpec(implicit ee: ExecutionEnv)
         .build()
       ahcConfig.isCompressionEnforced must beFalse
       ahcConfig.isFollowRedirect must beFalse
-      ahcConfig.getConnectTimeout must_== java.time.Duration.ofMillis(120000)
-      ahcConfig.getRequestTimeout must_== java.time.Duration.ofMillis(120000)
-      ahcConfig.getReadTimeout must_== java.time.Duration.ofMillis(120000)
+      ahcConfig.getConnectTimeout must_== java.time.Duration.ofMinutes(2)
+      ahcConfig.getRequestTimeout must_== java.time.Duration.ofMinutes(2)
+      ahcConfig.getReadTimeout must_== java.time.Duration.ofMinutes(2)
     }
   }
 }

@@ -31,8 +31,8 @@ public class Standalone {
     AsyncHttpClientConfig asyncHttpClientConfig =
         new DefaultAsyncHttpClientConfig.Builder()
             .setMaxRequestRetry(0)
-            .setShutdownQuietPeriod(Duration.ZERO)
-            .setShutdownTimeout(Duration.ZERO)
+            .setShutdownQuietPeriod(java.time.Duration.ZERO)
+            .setShutdownTimeout(java.time.Duration.ZERO)
             .build();
     AsyncHttpClient asyncHttpClient = new DefaultAsyncHttpClient(asyncHttpClientConfig);
 
